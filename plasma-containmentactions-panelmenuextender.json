@@ -1,0 +1,9 @@
+{
+    "KPlugin": {
+        "Name": "Panel Menu Extender",
+        "Description": "Adds configurable app shortcuts to the Plasma panel context menu",
+        "Icon": "utilities-system-monitor",
+        "License": "LGPL-2.0-or-later",
+        "Version": "1.0"
+    }
+}

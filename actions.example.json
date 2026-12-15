@@ -1,0 +1,21 @@
+{
+  "reloadOnOpen": true,
+  "actions": [
+    {
+      "label": "Open System Monitor",
+      "desktop": "org.kde.plasma-systemmonitor"
+    },
+    {
+      "desktop": "org.kde.dolphin"
+    },
+    {
+      "desktop": "org.kde.kate"
+    },
+    {
+      "label": "Open Downloads",
+      "icon": "folder-downloads",
+      "exec": "dolphin",
+      "args": ["--new-window", "~/Downloads"]
+    }
+  ]
+}
